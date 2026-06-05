@@ -1,0 +1,232 @@
+*{
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+}
+.nava{
+    height: 80px;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-left: 10%;
+    position: sticky;
+    top: 0px;
+    background-color: ivory;
+    z-index: 99;
+}
+.sub a{
+    text-decoration: none;
+    font-size: 20px;
+    color: black;
+    display: inline-block;
+    z-index: 1;
+    position: relative;
+    overflow: hidden;
+    padding: 5px 10px;
+}
+.sub a::before{
+    content: '';
+    position: absolute;
+    z-index: -1;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: purple;
+    border-radius: 8px;
+    transform: scaleX(0);
+    transform-origin: bottom;
+    transition: transform 0.3s ease;
+}
+.sub a:hover::before{
+    transform: scaleX(1);
+}
+.sub a:hover{
+    color: white;
+}
+.sub{
+    width: 500px;
+    display: flex;
+    justify-content: space-evenly;    
+}
+#vehicle{
+    width: 100%;
+    height: 600px;
+    background: url(./img/privatjet-canyon-630x360.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+.home{
+    width: 400px;
+    height: 400px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    padding: 10px;
+}
+
+#location{
+    text-align: center;
+    margin-top: 50px;
+}
+.about{
+    width: 100%;
+    height: 400px;  
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.ab{
+    line-height: 30px;
+}
+#company{
+    text-align: center;
+}
+.imge{
+    width: 100%;
+    height: 400px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.imge1{
+    width: 300px;
+    height: 300px;
+    position: relative;
+    transform-style: preserve-3d;
+    transition: 1s;
+}
+.front img{
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+}
+.front,.back{
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    backface-visibility: hidden; 
+}
+.front{
+    transform: rotatex(0deg);
+}
+.back{
+    border-radius: 20px;
+    background-color:chocolate;
+    transform: rotatex(180deg);
+}
+.back p{
+    font-size: larger;
+    color: aliceblue;
+
+}
+
+.imge1:hover{
+    transform: rotatex(180deg);
+}
+.image{
+    width: 100%;
+    height: 400px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.imag{
+    width: 300px;
+    height: 300px;
+    position: relative;
+    overflow: hidden;
+}
+.imag img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.5s;
+}
+.imag p{
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: chocolate;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: 0.5s;
+}
+.imag:hover img{
+    opacity: 0;
+}
+.imag:hover p{
+    top: 0;
+}
+#contact{
+    text-align: center;
+}
+.details{
+    width: 100%;
+    height: 450px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.detail{
+    width: 300px;
+    height: 300px;
+    line-height: 50px;
+    box-shadow: 0 0 30px 0;
+    text-align: center;
+    border-radius: 10px;
+
+}
+input{
+    border: none;
+    border-bottom: 1px solid black;
+    width: 250px;
+    margin-top: 30px;
+}
+.detailpara{
+    width: 300px;
+    line-height: 30px;
+}
+.foote{
+    width: 100%;
+    height: 400px;
+    box-shadow: 0 0 30px 0;
+}
+.foot{
+    width: 100%;
+    height: 250px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+   
+
+}
+.blacky{
+    width: 400px;
+    height: 200px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.jetg img{
+    width: 100px;
+    height: 100px;
+    transform: translateY(-50%);
+    animation: run 5s linear infinite;
+
+}
+@keyframes run {
+    0%{
+        transform: translate(100px)
+    }
+    100%{
+        transform: translate(1000px);
+    } 
+}
